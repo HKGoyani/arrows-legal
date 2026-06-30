@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Arrows – Escape Puzzle</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #F8F9FD;
+      --card: #FFFFFF;
+      --blue: #667CFF;
+      --red: #F23A5C;
+      --ink: #2B2E4F;
+      --muted: #8C90A6;
+      --border: #E7E8F3;
+    }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    header {
+      text-align: center;
+      padding: 52px 0 36px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+    .arrow {
+      width: 0;
+      height: 0;
+      border-left: 14px solid transparent;
+      border-right: 14px solid transparent;
+      border-bottom: 24px solid var(--blue);
+      margin: 0 auto 14px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: var(--ink);
+    }
+    .subtitle { color: var(--muted); font-size: 13px; letter-spacing: 1px; margin-top: 8px; }
+    .container { max-width: 700px; margin: 0 auto; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(43,46,79,0.04);
+    }
+    h2 {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: '';
+      display: block;
+      width: 3px;
+      height: 16px;
+      background: var(--blue);
+      border-radius: 2px;
+    }
+    p { color: #555977; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { list-style: none; padding: 0; }
+    ul li {
+      padding: 7px 0 7px 20px;
+      color: #555977;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    ul li:last-child { border-bottom: none; }
+    ul li::before { content: '›'; position: absolute; left: 0; color: var(--blue); font-weight: 700; }
+    .contact-box {
+      background: rgba(102,124,255,0.05);
+      border: 1px solid rgba(102,124,255,0.18);
+      border-radius: 12px;
+      padding: 20px 24px;
+      text-align: center;
+    }
+    .contact-box .label { font-size: 12px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+    .contact-box a {
+      color: var(--blue);
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+    .contact-box .note { font-size: 12px; color: var(--muted); margin-top: 8px; margin-bottom: 0; }
+    .faq-q { font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+    .faq-a { color: #555977; margin-bottom: 20px; font-size: 14px; }
+    .faq-a:last-child { margin-bottom: 0; }
+    .platform-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+    .tag-ios { background: rgba(102,124,255,0.12); color: var(--blue); border: 1px solid rgba(102,124,255,0.3); }
+    .tag-android { background: rgba(40,229,136,0.12); color: #1AAB67; border: 1px solid rgba(40,229,136,0.3); }
+    .links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+    .links a {
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .links a:hover { border-color: var(--blue); color: var(--blue); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="arrow"></div>
+    <h1>Support</h1>
+    <p class="subtitle">Arrows – Escape Puzzle</p>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>Contact Us</h2>
+      <div class="contact-box">
+        <div class="label">Email Support</div>
+        <a href="mailto:akashmangukiya10@gmail.com">akashmangukiya10@gmail.com</a>
+        <p class="note">We typically respond within 1–2 business days.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+
+      <p class="faq-q">How do I play Arrows – Escape Puzzle?</p>
+      <p class="faq-a">Tap an arrow to fire it off the board. If its path to the edge is clear, it flies off. If it is blocked, it turns red and you lose a life. You have 3 lives — clear the whole board to win. Boards get bigger and busier as you level up.</p>
+
+      <p class="faq-q">I removed ads but I still see ads — what do I do?</p>
+      <p class="faq-a">First, close and reopen the app. If ads are still showing, go to Settings and tap "Restore Purchases" at the bottom of the Remove Ads section. If the issue persists, email us with your order details:<br />
+        <span class="platform-tag tag-ios">iOS</span> Your Apple Order ID from your purchase confirmation email.<br />
+        <span class="platform-tag tag-android">Android</span> Your Google Play Order ID from your purchase confirmation email or Google Play → Account → Order History.
+      </p>
+
+      <p class="faq-q">Can I get a refund on Remove Ads?</p>
+      <p class="faq-a">All refunds are handled by the platform store:<br />
+        <span class="platform-tag tag-ios">iOS</span> Visit <strong>reportaproblem.apple.com</strong> and sign in with your Apple ID.<br />
+        <span class="platform-tag tag-android">Android</span> Open Google Play → Account → Order History, find the purchase, and tap "Request a Refund". Alternatively visit <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" style="color:var(--blue);">Google Play Refund Help</a>.
+      </p>
+
+      <p class="faq-q">I lost my level progress / streak after reinstalling the app.</p>
+      <p class="faq-a">Progress, streaks, and badges are stored locally on your device. Uninstalling the app will remove all local data. We recommend not uninstalling if you want to keep your progress. Unfortunately, we cannot restore locally lost data remotely.<br /><br />
+        Note: the Remove Ads purchase is tied to your store account and can always be restored via Settings → Restore Purchases.
+      </p>
+
+      <p class="faq-q">How do hints work?</p>
+      <p class="faq-a">You get 5 free hints. After that, tapping the hint button shows a short rewarded ad — watch it to reveal a safe arrow to fire. Hints are always optional.</p>
+
+      <p class="faq-q">What happens when I run out of lives?</p>
+      <p class="faq-a">You can watch a rewarded ad to refill your lives and keep playing the same board, or restart the level from the beginning with full lives.</p>
+
+      <p class="faq-q">The game crashes or has a bug — how do I report it?</p>
+      <p class="faq-a">Please email us at <strong>akashmangukiya10@gmail.com</strong> with:<br />
+        <span class="platform-tag tag-ios">iOS</span> Your device model (e.g. iPhone 15 Pro) and iOS version.<br />
+        <span class="platform-tag tag-android">Android</span> Your device model (e.g. Samsung Galaxy S24) and Android version.<br /><br />
+        Also include the level number and a description of what happened. Screenshots or screen recordings are very helpful.
+      </p>
+
+      <p class="faq-q">Is Arrows – Escape Puzzle free to play?</p>
+      <p class="faq-a">Yes — the game is completely free to download and play. It is supported by ads (banners, interstitials, and app open ads). You can remove all non-rewarded ads with a one-time "Remove Ads" purchase in Settings. Rewarded ads are always optional and only shown when you choose to watch one for a hint or extra lives.</p>
+
+      <p class="faq-q">How do daily challenges and streaks work?</p>
+      <p class="faq-a">A new daily challenge unlocks every day. Completing one extends your streak. Miss a day and your streak resets. You can view your streak history and trophies in the Collection and Challenge tabs.</p>
+
+    </section>
+
+    <section>
+      <h2>Legal</h2>
+      <p>Read our full legal documents below.</p>
+      <div class="links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Shayona. All rights reserved.<br />
+    Arrows – Escape Puzzle &mdash; com.shayona.arrows
+  </footer>
+</body>
+</html>

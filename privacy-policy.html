@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Arrows – Escape Puzzle</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #F8F9FD;
+      --card: #FFFFFF;
+      --blue: #667CFF;
+      --red: #F23A5C;
+      --ink: #2B2E4F;
+      --muted: #8C90A6;
+      --border: #E7E8F3;
+    }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    header {
+      text-align: center;
+      padding: 52px 0 36px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+    header .arrow {
+      width: 0;
+      height: 0;
+      border-left: 14px solid transparent;
+      border-right: 14px solid transparent;
+      border-bottom: 24px solid var(--blue);
+      margin: 0 auto 14px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: var(--ink);
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-top: 8px;
+    }
+    .updated {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 4px 12px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(43,46,79,0.04);
+    }
+    h2 {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: '';
+      display: block;
+      width: 3px;
+      height: 16px;
+      background: var(--blue);
+      border-radius: 2px;
+    }
+    h3 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--red);
+      margin: 20px 0 10px;
+    }
+    p { color: #555977; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { list-style: none; padding: 0; margin-bottom: 12px; }
+    ul li {
+      padding: 6px 0 6px 20px;
+      color: #555977;
+      position: relative;
+    }
+    ul li::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--blue);
+      font-weight: 700;
+    }
+    .highlight {
+      background: rgba(102,124,255,0.06);
+      border: 1px solid rgba(102,124,255,0.18);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 12px 0;
+      color: var(--blue);
+      font-size: 13px;
+    }
+    .highlight-orange {
+      background: rgba(242,58,92,0.05);
+      border: 1px solid rgba(242,58,92,0.18);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 12px 0;
+      color: var(--red);
+      font-size: 13px;
+    }
+    .platform-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+    .tag-ios { background: rgba(102,124,255,0.12); color: var(--blue); border: 1px solid rgba(102,124,255,0.3); }
+    .tag-android { background: rgba(40,229,136,0.12); color: #1AAB67; border: 1px solid rgba(40,229,136,0.3); }
+    .contact-box {
+      background: rgba(102,124,255,0.05);
+      border: 1px solid rgba(102,124,255,0.18);
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+    .contact-box a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="arrow"></div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Arrows – Escape Puzzle</p>
+    <span class="updated">Last updated: June 30, 2026</span>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>Overview</h2>
+      <p>
+        Arrows – Escape Puzzle ("the Game", "we", "our") is developed and published by Shayona.
+        This Privacy Policy applies to all platforms on which the Game is available,
+        including iOS (Apple App Store) and Android (Google Play Store).
+        It explains what information we collect, how we use it, and your rights regarding your data.
+      </p>
+      <div class="highlight">
+        We do not collect your name, email, location, or any personally identifiable information.
+        Game progress is stored locally on your device. The Game shows ads via Google AdMob,
+        which may use a device advertising identifier to personalise ads. The Game also uses
+        Firebase Analytics to collect anonymous gameplay data (such as level completion and
+        session length) to help us improve the experience.
+      </div>
+    </section>
+
+    <section>
+      <h2>Information We Do Not Collect</h2>
+      <p>Arrows – Escape Puzzle does not collect:</p>
+      <ul>
+        <li>Your name, email address, or contact details</li>
+        <li>Location data (GPS or otherwise)</li>
+        <li>Photos, camera, or microphone data</li>
+        <li>Health or fitness data</li>
+        <li>Contacts or calendar information</li>
+        <li>Browsing history or search history</li>
+        <li>Login credentials or account information</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data Stored on Your Device</h2>
+      <p>
+        The Game saves the following data <strong>locally on your device only</strong>
+        using the device's standard local storage (UserDefaults on iOS, SharedPreferences on Android).
+        This data never leaves your device:
+      </p>
+      <ul>
+        <li>Game progress (current level reached)</li>
+        <li>Daily challenge completion history</li>
+        <li>Streak data (current streak, longest streak)</li>
+        <li>Records (highest win streak, most wins in a day)</li>
+        <li>Collection badges (Level Legend, Perfect Play, Unstoppable)</li>
+        <li>Settings (sound, dark mode, language, vibration)</li>
+        <li>Remove Ads purchase status</li>
+      </ul>
+      <p>
+        <span class="platform-tag tag-ios">iOS</span>
+        This data is managed by iOS and may be included in your iCloud Backup if you have
+        iCloud Backup enabled in Settings.
+      </p>
+      <p>
+        <span class="platform-tag tag-android">Android</span>
+        This data is stored in the app's private storage. It is automatically removed
+        when you uninstall the app.
+      </p>
+      <p>You can delete all locally stored data by uninstalling the app.</p>
+    </section>
+
+    <section>
+      <h2>Advertising — Google AdMob</h2>
+      <p>
+        Arrows – Escape Puzzle is free to play and is supported by advertising.
+        We use <strong>Google AdMob</strong> (provided by Google LLC) to display ads within the Game,
+        including banner ads, interstitial ads, app open ads, and optional rewarded ads
+        (for hints and extra lives).
+      </p>
+      <p>AdMob may collect and use your device's advertising identifier to serve relevant ads and measure performance:</p>
+      <ul>
+        <li><span class="platform-tag tag-ios">iOS</span> IDFA (Identifier for Advertisers) — only if you grant App Tracking Transparency permission</li>
+        <li><span class="platform-tag tag-android">Android</span> Google Advertising ID (GAID) — used to show personalised ads; can be reset or opted out in device settings</li>
+        <li>IP address (used to infer general location for ad targeting — not stored)</li>
+        <li>Ad interaction data (impressions, clicks, view duration)</li>
+      </ul>
+
+      <h3>iOS — App Tracking Transparency (iOS 14.5+)</h3>
+      <p>
+        On iOS 14.5 and later, the Game will ask for your permission via Apple's
+        <strong>App Tracking Transparency</strong> prompt before your IDFA is used for personalised ads.
+      </p>
+      <ul>
+        <li><strong>Allow:</strong> AdMob may use your IDFA to show personalised ads</li>
+        <li><strong>Ask App Not to Track:</strong> AdMob will show non-personalised ads only; your IDFA is not used</li>
+      </ul>
+      <div class="highlight-orange">
+        You can change your tracking preference at any time in <strong>iOS Settings → Privacy &amp; Security → Tracking</strong>.
+      </div>
+
+      <h3>Android — Advertising ID</h3>
+      <p>
+        On Android, AdMob uses the Google Advertising ID (GAID) to serve personalised ads.
+        You can opt out of personalised ads or reset your Advertising ID at any time:
+      </p>
+      <div class="highlight-orange">
+        Go to <strong>Settings → Google → Ads</strong> (or <strong>Settings → Privacy → Ads</strong> on some devices)
+        to opt out of ads personalisation or reset your Advertising ID.
+      </div>
+
+      <p style="margin-top:12px;">
+        Ad data is processed by Google and governed by Google's Privacy Policy:<br />
+        <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>
+      </p>
+      <p>
+        To opt out of personalised advertising by Google across all apps and websites, visit:<br />
+        <a href="https://adssettings.google.com" target="_blank">adssettings.google.com</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>In-App Purchases</h2>
+      <p>
+        Arrows – Escape Puzzle offers one optional in-app purchase: <strong>Remove Ads</strong>.
+        All payments are processed by the platform's official store. We never see, handle, or store
+        your payment information.
+      </p>
+      <ul>
+        <li><span class="platform-tag tag-ios">iOS</span> Purchases are processed by <strong>Apple</strong> through the App Store. Governed by <a href="https://www.apple.com/privacy/" target="_blank">Apple's Privacy Policy</a>.</li>
+        <li><span class="platform-tag tag-android">Android</span> Purchases are processed by <strong>Google</strong> through Google Play. Governed by <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+        <li>We only receive confirmation that a purchase was completed — no payment details</li>
+        <li>Remove Ads is a non-consumable purchase, permanent and linked to your store account</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Analytics — Firebase Analytics</h2>
+      <p>
+        Arrows – Escape Puzzle uses <strong>Firebase Analytics</strong> (provided by Google LLC) to collect
+        anonymous, aggregated data about how the Game is used. This helps us understand gameplay
+        patterns and improve the experience.
+      </p>
+      <p>Firebase Analytics may collect the following data:</p>
+      <ul>
+        <li>App usage events (e.g. level started, level completed, level restarted, hint used)</li>
+        <li>Session length and frequency of use</li>
+        <li>Device model, OS version, and app version</li>
+        <li>Approximate country or region (derived from IP address — not stored)</li>
+        <li>In-app purchase events (product ID only — no payment details)</li>
+        <li>Streak and daily challenge completion events</li>
+      </ul>
+      <p>
+        <strong>This data is anonymous and not linked to your identity.</strong>
+        Firebase Analytics does not collect your name, email, precise location, or any
+        personally identifiable information.
+      </p>
+      <p>
+        Analytics data is processed by Google and governed by
+        <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
+        You can learn more about how Firebase uses data at:
+        <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Third-Party Services</h2>
+      <p>The Game integrates the following third-party services:</p>
+      <ul>
+        <li>
+          <strong>Google AdMob</strong> — advertising network. May use device advertising identifiers
+          (IDFA on iOS, GAID on Android) to serve and measure ads. Governed by
+          <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Firebase Analytics</strong> — anonymous app analytics by Google LLC.
+          Collects aggregated, non-identifiable usage data. Governed by
+          <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Apple StoreKit</strong> <span class="platform-tag tag-ios">iOS</span> — in-app purchase processing.
+          Governed by <a href="https://www.apple.com/privacy/" target="_blank">Apple's Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Google Play Billing</strong> <span class="platform-tag tag-android">Android</span> — in-app purchase processing.
+          Governed by <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Apple App Store</strong> <span class="platform-tag tag-ios">iOS</span> — app distribution.
+          Governed by Apple's Privacy Policy.
+        </li>
+        <li>
+          <strong>Google Play Store</strong> <span class="platform-tag tag-android">Android</span> — app distribution.
+          Governed by Google's Privacy Policy.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>
+        Arrows – Escape Puzzle is suitable for players of all ages. We do not
+        knowingly collect any personal information from children under the age of 13
+        (or the applicable age in your jurisdiction).
+      </p>
+      <p>
+        Google AdMob is configured to treat all ad requests as coming from a general audience.
+      </p>
+      <p>
+        <span class="platform-tag tag-ios">iOS</span>
+        Personalised advertising based on tracking is only enabled with the user's explicit
+        consent via the iOS App Tracking Transparency prompt. If consent is not granted,
+        only non-personalised ads are shown.
+      </p>
+      <p>
+        <span class="platform-tag tag-android">Android</span>
+        Users can opt out of personalised ads at any time via Android device settings
+        (Settings → Google → Ads).
+      </p>
+    </section>
+
+    <section>
+      <h2>Data Security</h2>
+      <p>
+        All game progress data is stored locally on your device and its security is
+        managed by your device's operating system and your personal device security settings
+        (such as passcode, Face ID, fingerprint, or PIN). We have no access to this data.
+      </p>
+      <p>
+        Ad-related data transmitted to Google AdMob and analytics data transmitted to
+        Firebase Analytics are encrypted in transit using industry-standard TLS encryption.
+      </p>
+    </section>
+
+    <section>
+      <h2>Your Rights</h2>
+      <p>You have the following controls over data related to this Game:</p>
+      <ul>
+        <li>
+          <span class="platform-tag tag-ios">iOS</span>
+          <strong>Tracking permission:</strong> Change at any time in iOS Settings → Privacy &amp; Security → Tracking → Arrows – Escape Puzzle
+        </li>
+        <li>
+          <span class="platform-tag tag-android">Android</span>
+          <strong>Ad personalisation:</strong> Opt out or reset Advertising ID in Settings → Google → Ads
+        </li>
+        <li><strong>Ad personalisation (all platforms):</strong> Opt out at <a href="https://adssettings.google.com" target="_blank">adssettings.google.com</a></li>
+        <li><strong>Game data:</strong> Delete all local data by uninstalling the app, or reset progress anytime via Settings → Reset progress in the Game</li>
+        <li>
+          <span class="platform-tag tag-ios">iOS</span>
+          <strong>IDFA reset:</strong> Reset your advertising identifier in iOS Settings → Privacy &amp; Security → Tracking
+        </li>
+        <li>
+          <span class="platform-tag tag-android">Android</span>
+          <strong>GAID reset:</strong> Reset your Google Advertising ID in Settings → Google → Ads → Reset advertising ID
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be
+        reflected by an updated "Last updated" date at the top of this page.
+        Continued use of the Game after changes are posted constitutes your acceptance
+        of the updated policy.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us:</p>
+      <div class="contact-box">
+        <strong>Shayona</strong><br />
+        Email: <a href="mailto:akashmangukiya10@gmail.com">akashmangukiya10@gmail.com</a><br />
+        App: Arrows – Escape Puzzle<br />
+        App ID (iOS): com.shayona.arrows<br />
+        Package (Android): com.shayona.arrows
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Shayona. All rights reserved.<br />
+    Arrows – Escape Puzzle &mdash; com.shayona.arrows
+  </footer>
+</body>
+</html>
